@@ -1,0 +1,45 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments (if anyone sets one up for dev/testing)
+.venv/
+venv/
+env/
+.env
+
+# Package build artifacts
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── enterLater runtime files ──────────────────────────────────────────────────
+# Worker scripts and job state (normally live in ~/.local/state/enterLater/,
+# but exclude if someone runs the tool from the project directory)
+job_*.sh
+job_*.json
+enterLater.log
+*.log
+
+# Local user config (the example is tracked; personal config is not)
+config.ini
+
+# ── Editor / IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ── Linux desktop / file manager ─────────────────────────────────────────────
+.directory
+.Trash-*
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
